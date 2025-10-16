@@ -1,3 +1,4 @@
+import odoo
 from odoo import models, fields
 
 class InventarioJoyeria(models.Model):
