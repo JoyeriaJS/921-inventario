@@ -23,3 +23,4 @@ exec odoo \
     --smtp-password="${ODOO_SMTP_PASSWORD}" \
     --email-from="${ODOO_EMAIL_FROM}" \
     --addons-path=/mnt/custom_addons,/usr/lib/python3/dist-packages/odoo/addons
+exec odoo --addons-path=/mnt/custom_addons,/usr/lib/python3/dist-packages/odoo/addons
